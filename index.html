@@ -4,45 +4,213 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fathimathul Hanna P — Software Development M.Voc student at CUSAT with experience in Java, Flutter, Dart, Python, and full-stack web development.">
 
-    <title>Hanna | Home</title>
+    <title>Hanna | Software Developer Portfolio</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <section class="home">
+    <header class="site-header">
+        <nav class="nav-container" aria-label="Primary navigation">
+            <a href="index.html" class="brand">
+                <span class="brand-mark" aria-hidden="true">FH</span>
+                <span>Hanna.</span>
+            </a>
 
-        <div class="home-content">
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
 
-            <p class="small-text">HELLO, I'M</p>
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-            <h1>Fathimathul Hanna P</h1>
+    <main>
+        <section class="page-section">
+            <div class="container">
 
-            <h2>Software Development Student</h2>
+                <div class="home-hero">
+                    <div class="status-pill animate-in">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span>M.Voc in Software Development @ CUSAT · Open to Opportunities</span>
+                    </div>
 
-            <p class="intro">
-                I am a software development student who enjoys
-                creating websites and learning new technologies.
-            </p>
+                    <p class="small-text animate-in">HELLO, I'M</p>
 
-            <div class="buttons">
+                    <h1 class="gradient-text animate-in delay-1">Fathimathul Hanna P</h1>
 
-                <a href="about.html" class="btn">
-                    About Me
-                </a>
+                    <h2 class="animate-in delay-1">Software Developer · Java, Flutter &amp; Full-Stack Web</h2>
 
-                <a href="contact.html" class="btn btn-outline">
-                    Contact Me
-                </a>
+                    <p class="intro animate-in delay-2">
+                        Software Development graduate (B.Voc, CGPA 8.66) pursuing an M.Voc at CUSAT,
+                        with internship experience building and testing Java modules at M2H Infotech LLP
+                        and hands-on exposure to web, mobile, and database-driven applications.
+                    </p>
+
+                    <div class="buttons animate-in delay-2">
+                        <a href="projects.html" class="btn">
+                            <span>View Projects</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+
+                        <a href="about.html" class="btn btn-outline">
+                            <span>About &amp; Experience</span>
+                        </a>
+
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Contact Me</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-socials animate-in delay-2">
+                        <a class="social-pill" href="https://github.com/fathmathulhanna" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                            </svg>
+                            <span>github.com/fathmathulhanna</span>
+                        </a>
+
+                        <a class="social-pill" href="https://www.linkedin.com/in/fathimathul-hanna-p-0b38972a7" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                            </svg>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Resume Key Metrics -->
+                <div class="hero-highlights animate-in delay-3">
+                    <article class="highlight-card">
+                        <span class="highlight-label">B.Voc Result</span>
+                        <h3 class="highlight-value">8.66 CGPA</h3>
+                        <p class="highlight-sub">Farook College (Autonomous), Kozhikode · Mar 2026</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <span class="highlight-label">Internship</span>
+                        <h3 class="highlight-value">M2H Infotech LLP</h3>
+                        <p class="highlight-sub">Software Dev Intern · Java modules (Jan–Mar 2026)</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <span class="highlight-label">Projects Built</span>
+                        <h3 class="highlight-value">Mobile &amp; Web Apps</h3>
+                        <p class="highlight-sub">Flutter + Firebase, HTML/CSS/JS, PHP &amp; MySQL</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <span class="highlight-label">Leadership</span>
+                        <h3 class="highlight-value">100+ Participants</h3>
+                        <p class="highlight-sub">Quiz Event Coordinator at “Skilla” Tech Fest</p>
+                    </article>
+                </div>
+
+                <!-- Featured Experience Preview -->
+                <div class="section-header animate-in delay-3">
+                    <h2 class="section-heading">Internship Experience</h2>
+                    <a href="about.html#experience" class="section-link">Full background &rarr;</a>
+                </div>
+
+                <article class="timeline-card animate-in delay-3">
+                    <div class="timeline-header">
+                        <div>
+                            <h3 class="timeline-role">Software Development Intern</h3>
+                            <p class="timeline-org">M2H Infotech LLP · Kozhikode, Kerala</p>
+                        </div>
+                        <span class="date-badge">Jan 2026 – Mar 2026</span>
+                    </div>
+                    <ul class="bullet-list">
+                        <li>Completed an academic-curriculum internship on the “UAB WPS and UAB FTS” project, developing and testing Java-based modules under guidance from senior developers.</li>
+                        <li>Applied core Java and object-oriented programming concepts to build, debug, and deliver functional components within project timelines.</li>
+                        <li>Received a positive performance evaluation for consistency, code quality, and rapid onboarding with new tools.</li>
+                    </ul>
+                </article>
+
+                <!-- Featured Projects Preview -->
+                <div class="section-header animate-in delay-3">
+                    <h2 class="section-heading">Featured Projects</h2>
+                    <a href="projects.html" class="section-link">View all 3 projects &rarr;</a>
+                </div>
+
+                <div class="projects-grid animate-in delay-3">
+                    <article class="project-card">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-category">Mobile Application</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <h3 class="project-title">PaletteView — Online Painting Marketplace</h3>
+                            <ul class="bullet-list">
+                                <li>Developed a mobile app enabling artists to showcase and sell paintings with browsing, listing, and purchase flows.</li>
+                                <li>Implemented secure cloud data storage using Firebase and streamlined buying/selling interactions.</li>
+                            </ul>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Firebase</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-category">Web Platform</span>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <h3 class="project-title">Fresh Steps — Shoe Cleaning Service Website</h3>
+                            <ul class="bullet-list">
+                                <li>Built a responsive web platform for booking shoe-cleaning services with free pickup and delivery scheduling.</li>
+                                <li>Implemented service listings and a contact form with a clean UI to improve accessibility and booking conversion.</li>
+                            </ul>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PHP</span>
+                        </div>
+                    </article>
+                </div>
 
             </div>
+        </section>
+    </main>
 
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 Fathimathul Hanna P · Kakkodi, Kerala</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://github.com/fathmathulhanna" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/fathimathul-hanna-p-0b38972a7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
         </div>
+    </footer>
 
-    </section>
-
+    <script src="js/main.js"></script>
 </body>
 
 </html>

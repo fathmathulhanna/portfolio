@@ -4,63 +4,198 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Fathimathul Hanna P — Email, phone, LinkedIn, GitHub, and Kakkodi, Kerala location details.">
 
     <title>Hanna | Contact</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <section class="contact-page">
+    <header class="site-header">
+        <nav class="nav-container" aria-label="Primary navigation">
+            <a href="index.html" class="brand">
+                <span class="brand-mark" aria-hidden="true">FH</span>
+                <span>Hanna.</span>
+            </a>
 
-        <div class="contact-container">
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
 
-            <p class="small-text">GET IN TOUCH</p>
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-            <h1>Contact Me</h1>
+    <main>
+        <section class="page-section">
+            <div class="container">
 
-            <p class="contact-intro">
-                If you would like to get in touch with me,
-                feel free to send me a message.
-            </p>
+                <p class="small-text animate-in">GET IN TOUCH</p>
 
+                <h1 class="page-title gradient-text animate-in">Contact Me</h1>
 
-            <div class="contact-details">
+                <p class="contact-intro animate-in delay-1">
+                    Open to software development opportunities, internships, and collaborative web or mobile projects.
+                    Reach out directly or connect on LinkedIn and GitHub.
+                </p>
 
-                <div>
-                    <h3>Email</h3>
-                    <p>fathimathulhannap77@gmail.com</p>
+                <div class="contact-layout animate-in delay-2">
+                    <div class="contact-details">
+                        <div class="contact-card">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                    <polyline points="22,6 12,13 2,6"></polyline>
+                                </svg>
+                            </div>
+                            <div class="contact-card-body">
+                                <h3>Email</h3>
+                                <a class="contact-link" href="mailto:fathimathulhannap77@gmail.com">fathimathulhannap77@gmail.com</a>
+                                <div>
+                                    <button type="button" class="copy-btn" data-copy="fathimathulhannap77@gmail.com">
+                                        <span>Copy Email</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                            </div>
+                            <div class="contact-card-body">
+                                <h3>Phone</h3>
+                                <a class="contact-link" href="tel:+917736712877">+91 7736712877</a>
+                                <div>
+                                    <button type="button" class="copy-btn" data-copy="+91 7736712877">
+                                        <span>Copy Phone</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="contact-card-body">
+                                <h3>Location</h3>
+                                <p>Kakkodi, Kerala</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-card-body">
+                                <h3>LinkedIn</h3>
+                                <a class="contact-link" href="https://www.linkedin.com/in/fathimathul-hanna-p-0b38972a7" target="_blank" rel="noopener noreferrer">
+                                    linkedin.com/in/fathimathul-hanna-p-0b38972a7
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-card-body">
+                                <h3>GitHub</h3>
+                                <a class="contact-link" href="https://github.com/fathmathulhanna" target="_blank" rel="noopener noreferrer">
+                                    github.com/fathmathulhanna
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-card">
+                        <h2>Send a Message</h2>
+                        <p class="form-subtitle">Fill out the form below to compose an email directly.</p>
+
+                        <form id="contactForm" class="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" name="name" placeholder="Your full name" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" placeholder="Internship, project, or hello">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+                            </div>
+
+                            <div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div>
+
+                            <button type="submit" class="btn">
+                                <span>Send Message</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
                 </div>
 
-                <div>
-                    <h3>Phone</h3>
-                    <p>+91 77367 12877</p>
-                </div>
-
-                <div>
-                    <h3>Location</h3>
-                    <p>Kozhikode, India</p>
+                <div class="page-buttons animate-in delay-3">
+                    <a href="index.html" class="btn">Home</a>
+                    <a href="projects.html" class="btn btn-outline">View Projects</a>
                 </div>
 
             </div>
+        </section>
+    </main>
 
-            <div class="page-buttons">
-
-                <a href="index.html" class="btn">
-                    Home
-                </a>
-
-                <a href="about.html" class="btn btn-outline">
-                    About Me
-                </a>
-
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 Fathimathul Hanna P · Kakkodi, Kerala</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://github.com/fathmathulhanna" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/fathimathul-hanna-p-0b38972a7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </div>
-
         </div>
+    </footer>
 
-    </section>
-
+    <script src="js/main.js"></script>
 </body>
 
 </html>

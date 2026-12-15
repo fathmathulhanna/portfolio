@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Fathimathul Hanna P — PaletteView (Flutter/Firebase), Fresh Steps, and Spectacles & Eyewear E-Commerce.">
+
+    <title>Hanna | Projects</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <nav class="nav-container" aria-label="Primary navigation">
+            <a href="index.html" class="brand">
+                <span class="brand-mark" aria-hidden="true">FH</span>
+                <span>Hanna.</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <div class="container">
+
+                <p class="small-text animate-in">SELECTED WORK</p>
+
+                <h1 class="page-title gradient-text animate-in">Projects</h1>
+
+                <p class="projects-intro animate-in delay-1">
+                    Academic and personal projects across cross-platform mobile development and
+                    responsive full-stack web applications.
+                </p>
+
+                <div class="filter-bar animate-in delay-1" role="group" aria-label="Filter projects by category">
+                    <button type="button" class="filter-btn is-active" data-filter="all">All Projects (3)</button>
+                    <button type="button" class="filter-btn" data-filter="mobile">Mobile (Flutter)</button>
+                    <button type="button" class="filter-btn" data-filter="web">Web (PHP / Full-Stack)</button>
+                </div>
+
+                <div class="projects-grid animate-in delay-2" id="projectsGrid">
+                    <article class="project-card" data-category="mobile">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-category">Mobile Application</span>
+                                <span class="project-year">2025</span>
+                            </div>
+                            <h2 class="project-title">PaletteView — Online Painting Marketplace</h2>
+                            <ul class="bullet-list">
+                                <li>Developed a mobile application enabling artists to showcase and sell paintings, including browsing, listing, and purchase flows.</li>
+                                <li>Implemented secure cloud data storage using Firebase and streamlined buying/selling interactions for a smooth user experience.</li>
+                            </ul>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Firebase</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-category">Web Application</span>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <h2 class="project-title">Fresh Steps — Shoe Cleaning Service Website</h2>
+                            <ul class="bullet-list">
+                                <li>Built a responsive web platform for booking shoe-cleaning services, including free pickup and delivery scheduling.</li>
+                                <li>Implemented service listings and a contact form with a clean, user-friendly UI to improve service accessibility and booking conversion.</li>
+                            </ul>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PHP</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <div>
+                            <div class="project-top">
+                                <span class="project-category">E-Commerce Web App</span>
+                                <span class="project-year">2023</span>
+                            </div>
+                            <h2 class="project-title">Spectacles &amp; Eyewear E-Commerce Website</h2>
+                            <ul class="bullet-list">
+                                <li>Built a responsive product showcase website featuring structured product categories, intuitive navigation, and a contact form backed by XAMPP.</li>
+                            </ul>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">XAMPP</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="page-buttons animate-in delay-3">
+                    <a href="https://github.com/fathmathulhanna" target="_blank" rel="noopener noreferrer" class="btn">
+                        <span>Explore GitHub</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                            <polyline points="15 3 21 3 21 9"></polyline>
+                            <line x1="10" y1="14" x2="21" y2="3"></line>
+                        </svg>
+                    </a>
+                    <a href="about.html" class="btn btn-outline">About &amp; Skills</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Me</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 Fathimathul Hanna P · Kakkodi, Kerala</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+                <a href="https://github.com/fathmathulhanna" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/fathimathul-hanna-p-0b38972a7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
